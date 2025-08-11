@@ -3,7 +3,7 @@ import java.util.OptionalInt;
 public class Person {
     private final String name;
     private final String surname;
-    private Integer age; // Используем Integer для возможности null (неизвестный возраст)
+    private Integer age;
     private String address;
 
     public Person(String name, String surname) {
